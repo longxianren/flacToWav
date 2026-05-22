@@ -1,0 +1,10 @@
+*.user
+*.suo
+*.tmp
+*.log
+__pycache__/
+*.pyc
+ffmpeg-release-essentials.zip
+ffmpeg-extract/
+test-progress*.flac
+test-progress*.wav
